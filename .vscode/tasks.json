@@ -8,6 +8,8 @@
                 "-fdiagnostics-color=always",
                 "-g",
                 "-std=c++17",
+                "-I${workspaceFolder}/include",
+                "-I${workspaceFolder}/vendor",
                 "-IC:/raylib-6.2_win64_mingw-w64/include",
                 "${workspaceFolder}\\src\\main.cpp",
                 "-o",
